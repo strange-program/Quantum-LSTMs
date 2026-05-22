@@ -144,7 +144,7 @@ def encoding_layer(x,w):
     """Layer of RY rotations encoding the input features."""
     for idx, element in enumerate(x):
         qml.RY(torch.arctan(element), wires=idx)
-        qml.RZ(torch.arctan(element**2), wires=idx)
+        #qml.RZ(torch.arctan(element**2), wires=idx)
         qml.RY(w[idx], wires=idx)
 
 def entangling_layer(nqubits):
