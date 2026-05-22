@@ -13,13 +13,13 @@ import torch.optim as optim
 from sklearn.preprocessing import MinMaxScaler
 
 def system(theta,t,b,g,l,m):
-	theta1 = theta[0]
-	theta2 = theta[1]
-	dtheta1_dt = theta2
-	dtheta2_dt = -(b/m)*theta2-g*math.sin(theta1)
-	dtheta_dt=[dtheta1_dt,dtheta2_dt]
+    theta1 = theta[0]
+    theta2 = theta[1]
+    dtheta1_dt = theta2
+    dtheta2_dt = -(b/m)*theta2-g*math.sin(theta1)
+    dtheta_dt=[dtheta1_dt,dtheta2_dt]
 
-	return dtheta_dt
+    return dtheta_dt
 
 
 
@@ -48,9 +48,9 @@ theta = odeint(system,theta_0,t,args = (b,g,l,m))
 # 	plt.xlim([0,20])
 # 	plt.ylim([0,20])
 
-	
+    
 # 	plt.savefig(filename)
-	
+    
 # Plotting	
 # plt.plot(t,theta[:,0],'b-')
 # plt.plot(t,theta[:,1],'r--')
@@ -62,45 +62,45 @@ dataset = scaler.fit_transform(theta[:,1].reshape(-1, 1))
 
 
 def plotting_test(x, data_src):
-	# create a figure window
-	fig = plt.figure(1, figsize=(9,8))
-	ax1 = fig.add_subplot()
-	ax1.plot(x,data_src)
-	ax1.axhline(color="grey", ls="--", zorder=-1)
-	ax1.set_ylim(-1,1)
-	ax1.text(0.5, 0.95,'Damped SHM', ha='center', va='top',
-		 transform = ax1.transAxes)
+    # create a figure window
+    fig = plt.figure(1, figsize=(9,8))
+    ax1 = fig.add_subplot()
+    ax1.plot(x,data_src)
+    ax1.axhline(color="grey", ls="--", zorder=-1)
+    ax1.set_ylim(-1,1)
+    ax1.text(0.5, 0.95,'Damped SHM', ha='center', va='top',
+         transform = ax1.transAxes)
 
-	plt.show()
+    plt.show()
 
 def transform_data_single_predict(data, seq_length):
-	x = []
-	y = []
+    x = []
+    y = []
 
-	for i in range(len(data)-seq_length-1):
-		_x = data[i:(i+seq_length)]
-		_y = data[i+seq_length]
-		x.append(_x)
-		y.append(_y)
-	x_var = Variable(torch.from_numpy(np.array(x).reshape(-1, seq_length)).float())
-	y_var = Variable(torch.from_numpy(np.array(y)).float())
+    for i in range(len(data)-seq_length-1):
+        _x = data[i:(i+seq_length)]
+        _y = data[i+seq_length]
+        x.append(_x)
+        y.append(_y)
+    x_var = Variable(torch.from_numpy(np.array(x).reshape(-1, seq_length)).float())
+    y_var = Variable(torch.from_numpy(np.array(y)).float())
 
-	return x_var, y_var
+    return x_var, y_var
 
 
 
 def get_damped_shm_data(data = dataset, seq_len = 4):
-	return transform_data_single_predict(data = data, seq_length = seq_len)
+    return transform_data_single_predict(data = data, seq_length = seq_len)
 
 
 def main():
-	x, y = get_damped_shm_data()
-	plotting_test(t, dataset)
+    x, y = get_damped_shm_data()
+    plotting_test(t, dataset)
 
-	print(x.size())
-	print(y.size())
+    print(x.size())
+    print(y.size())
 
 
 
 if __name__ == '__main__':
-	main()
+    main()
