@@ -1,0 +1,76 @@
+lstm - RMSE: 0.3303, R2: 0.8767, MAE: 0.2221
+clstm - RMSE: 0.3188, R2: 0.8846, MAE: 0.2129
+cqlstm - RMSE: 0.3283, R2: 0.8834, MAE: 0.2182
+cqlstm_8qubits - RMSE: 0.3203, R2: 0.8888, MAE: 0.2119
+
+model1 - RMSE: 0.3275, R2: 0.8840, MAE: 0.2181
+model2 - RMSE: 0.3339, R2: 0.8794, MAE: 0.2260
+model3 - RMSE: 0.3238, R2: 0.8864, MAE: 0.2147
+model4 - RMSE: 0.3260, R2: 0.8836, MAE: 0.2188
+model5 - RMSE: 0.3262, R2: 0.8849, MAE: 0.2169
+
+model6 - RMSE: 0.3283, R2: 0.8834, MAE: 0.2182
+model6_2qlayers - RMSE: 0.3310, R2: 0.8815, MAE: 0.2204
+model6_3qlayers - RMSE: 0.3311, R2: 0.8813, MAE: 0.2228
+model6_4qlayers - RMSE: 0.3342, R2: 0.8790, MAE: 0.2239
+
+model7 - RMSE: 0.3317, R2: 0.8807, MAE: 0.2226
+model7_2qlayers - RMSE: 0.3349, R2: 0.8787, MAE: 0.2250
+model7_3qlayers - RMSE: 0.3409, R2: 0.8743, MAE: 0.2289
+
+model8 - RMSE: 0.3204, R2: 0.8888, MAE: 0.2129
+model8_8qubits - RMSE: 0.3061, R2: 0.8984, MAE: 0.2018
+
+model9 - RMSE: 0.3264, R2: 0.8847, MAE: 0.2166
+model9_8qubits - RMSE: 0.3092, R2: 0.8915, MAE: 0.2039
+
+model10 - RMSE: 0.3222, R2: 0.8876, MAE: 0.2134
+model10_8qubits - RMSE: 0.3133, R2: 0.8935, MAE: 0.2072
+
+model11 - RMSE: 0.3231, R2: 0.8794, MAE: 0.2260
+model11_8qubits - RMSE: 0.3140, R2: 0.8930, MAE: 0.2069
+
+model12 - RMSE: 0.3221, R2: 0.8876, MAE: 0.2133
+model12_8qubits - RMSE: 0.2988, R2: 0.9033, MAE: 0.1961
+
+model13 - RMSE: 0.3170, R2: 0.8911, MAE: 0.2095
+model13_8qubits - RMSE: 0.3020, R2: 0.9012, MAE: 0.1973 
+
+
+-------------------------------------------------------
+
+modelQ1 - RMSE: 0.3600, R2: 0.8597, MAE: 0.2404
+modelQ1 (best) - RMSE: 0.3570, R2: 0.8620, MAE: 0.2493
+modelQ1_8qubits - RMSE: 0.3433, R2: 0.8725, MAE: 0.2334
+modelQ2 - RMSE: 0.3483, R2: 0.8686, MAE: 0.2399
+
+modelC14 - RMSE: 0.3275, R2: 0.8839, MAE: 0.2180
+modelC6 - RMSE: 0.3299, R2: 0.8822, MAE: 0.2199
+
+-------------------------------------------------------
+
+=========================================================
+
+model13_8qubits_1e-3 - RMSE: 0.3001, R2: 0.9025, MAE: 0.1963
+
+=========================================================
+
+cqlstm (history 64) - RMSE: 0.3345, R2: 0.8790, MAE: 0.2245
+cqlstm (history 32) - RMSE: 0.3366, R2: 0.8775, MAE: 0.2282
+
+model12 (history 64) - RMSE: 0.3207, R2: 0.8886, MAE: 0.2126
+model12 (history 32) - RMSE: 0.3257, R2: 0.8855, MAE: 0.2219
+
+modelN1 - RMSE: 0.3129, R2: 0.8939, MAE: 0.2053
+modelN1_h64 - RMSE: 0.3212, R2: 0.8883, MAE: 0.2127
+modelN1_1 - RMSE: 0.3073, R2: 0.8979, MAE: 0.2013
+
+modelN2 - RMSE: 0.3269, R2: 0.8843, MAE: 0.2169
+modelN3 - RMSE: 0.3136, R2: 0.8933, MAE: 0.2070
+
+m7 - RMSE: 0.3167, R2: 0.8912, MAE: 0.2091
+m8 - RMSE: 0.2999, R2: 0.9025, MAE: 0.1957
+
+m9 - RMSE: 0.3206, R2: 0.8885, MAE: 0.2108
+m10 - RMSE: 0.3032, R2: 0.9004, MAE: 0.1989
+
