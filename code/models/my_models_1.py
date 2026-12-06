@@ -1933,7 +1933,7 @@ class model13(nn.Module):
 
 # No quantum
 
-class modelNoQ(nn.Module):
+class NoQ(nn.Module):
     def __init__(
         self,
         input_size,
@@ -1963,8 +1963,7 @@ class modelNoQ(nn.Module):
         self.exit = nn.Linear(self.n_qubits, self.hidden_size * 4)
         self.relu = nn.ReLU()
 
-        self.linear1 = nn.Linear(4,4)
-        self.linear2 = nn.Linear(4,4)
+        self.linear = nn.Linear(4,4)
 
     def to(self, *args, **kwargs):
         # Keep the TorchLayer parameters on CPU even if the parent module is moved to GPU
@@ -1999,9 +1998,8 @@ class modelNoQ(nn.Module):
             entry = self.relu(entry)
             entry = self.entry2(entry)
 
-            qubits = self.linear1(entry)
+            qubits = self.linear(entry)
             qubits = self.relu(qubits)
-            qubits = self.linear2(qubits)
 
             gates = self.exit(entry + qubits)
 
